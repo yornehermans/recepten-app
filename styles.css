@@ -4,4 +4,4 @@
 
 label select{display:block;width:100%;padding:10px;border:1px solid var(--l);border-radius:9px;margin-top:4px;background:white}.productLinks{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.productLinks a{white-space:nowrap}.ingredient>span:first-child{min-width:0}@media(max-width:520px){.ingredient{align-items:flex-start}.productLinks{justify-content:flex-start}}
 
-.card>small:first-child{display:block;color:var(--a);font:700 17px Georgia,serif;margin-bottom:5px}
+.card>small:first-child{display:block;color:var(--a);font:700 15px Georgia,serif;margin-bottom:5px}
