@@ -1,0 +1,2068 @@
+[
+  {
+    "id": "pita-broodjes",
+    "title": "Pita broodjes",
+    "category": "Brood",
+    "ingredients": [
+      "500 g bloem",
+      "300 ml water",
+      "7 g gist (1 pakje)",
+      "5 g zout",
+      "3 g suiker",
+      "Scheutje olijfolie"
+    ],
+    "steps": [
+      "Droge ingrediënten mengen. Water toevoegen en kneden tot een bol. In een geoliede kom laten rusten voor een uur / twee uur, bedekt met handdoek",
+      "Na het rusten nog een keer kneden, in gelijke balletjes verdelen (8-12), en balletjes wederom laten rusten met een handdoek (20-30 min)",
+      "Balletjes uitrollen met wat bloem tot dunne schijven en op hoogste stand oven bakken. Tussendoor omdraaien"
+    ],
+    "dish": "Brood & wraps",
+    "cuisine": "Midden-Oosters",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "naan-brood",
+    "title": "Naan brood",
+    "category": "Brood",
+    "ingredients": [
+      "500 g bloem",
+      "100 ml water",
+      "200 g Griekse yoghurt",
+      "7 g gist (1 pakje)",
+      "1 el suiker",
+      "1 tl (5 gr) zout",
+      "2 el olijfolie"
+    ],
+    "steps": [
+      "Droge ingrediënten mengen. Water en yoghurt toevoegen en kneden tot een bol. In een geoliede kom laten rusten voor een uur / twee uur, bedekt met handdoek",
+      "Na het rusten nog een keer kneden, in gelijke balletjes verdelen (6-10), en balletjes wederom laten rusten met een handdoek (20-30 min)",
+      "Balletjes uitrollen met wat bloem tot dunne langwerpige schijven (Naanbrood vorm) en in een droge pan bakken tot ze gekleurd zijn aan beide kanten. Eventueel bestrijken met boter en knoflook(poeder)"
+    ],
+    "dish": "Brood & wraps",
+    "cuisine": "Aziatisch / Indiaas",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "geroosterde-paprika-spread",
+    "title": "Geroosterde paprika spread",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "100 g zuivelspread",
+      "1 el crème fraîche (als die er nog staat)",
+      "2 zoete puntpaprika’s",
+      "Zout, peper, paprikapoeder, uienpoeder, knoflookpoeder, cayennepeper"
+    ],
+    "steps": [
+      "Puntpaprika’s roosteren in de oven (30 min, 200 graden C). Schil eraf halen. Alles blenden in de keukenmachine"
+    ],
+    "dish": "Saus, dip & beleg",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "eiersalade",
+    "title": "Eiersalade",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "Eieren",
+      "Mayonaise",
+      "Mosterd",
+      "Zout, peper"
+    ],
+    "steps": [
+      "Eieren koken, tussen de 8 en 10 minuten",
+      "Alles in een potje prakken tot een salade, andere ingrediënten naar smaak toevoegen"
+    ],
+    "dish": "Saus, dip & beleg",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "hummus",
+    "title": "Hummus",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "Kikkererwten (gedroogd), weinig nodig voor veel hummus",
+      "Baking soda (zuiveringszout)",
+      "Tahini",
+      "Ijsblokjes / koud water",
+      "Citroensap",
+      "Zout",
+      "Extra vierge olijfolie",
+      "Paprikapoeder"
+    ],
+    "steps": [
+      "Kikkererwten ‘s nachts laten weken in een grote kom tot ze water hebben opgenomen",
+      "Kikkererwten een uurtje koken met een snuif baking soda, of tot ze gaar zijn",
+      "In een keukenmachine blenden met tahini naar smaak tot een kruimelige substantie",
+      "Ijsblokjes / koud water toevoegen tot het een gladde mix is",
+      "Citroensap en zout toevoegen en een laatste keer blenden. Serveren met scheut olijfolie en paprikapoeder"
+    ],
+    "dish": "Saus, dip & beleg",
+    "cuisine": "Midden-Oosters",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "tzatziki",
+    "title": "Tzatziki",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "500 g Griekse Yoghurt",
+      "Citroensap",
+      "Extra vierge olijfolie",
+      "Knoflook",
+      "1 komkommer",
+      "Zout, peper"
+    ],
+    "steps": [
+      "Halveer de komkommers in de lengte en schraap de zaadlijsten eruit met een lepel. Rasp de komkommer grof en laat uitlekken in een vergiet",
+      "Rasp de knoflook fijn en meng met de yoghurt, olijfolie, citroensap en de komkommer. Kruid af naar smaak"
+    ],
+    "dish": "Saus, dip & beleg",
+    "cuisine": "Midden-Oosters",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "zalmspread",
+    "title": "Zalmspread",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "100 g gerookte zalm",
+      "½ citroen",
+      "100 g zuivelspread",
+      "3 g verse dille",
+      "25 g kappertjes",
+      "1 el water",
+      "1 lente ui",
+      "Zout, peper, knoflookpoeder"
+    ],
+    "steps": [
+      "Lenteui in dunne ringen snijden. Schil van de citroen raspen en uitpersen",
+      "Zuivelspread met ¾ van de zalm, de lente ui, ½ tl citroenrasp, 1 el citroensap, knoflookpoeder, 2/3 dille, 2/3 kappertjes en water blenden. Kruiden met peper en zout",
+      "Afwerken met de rest van de zalm, dille, kappertjes en citroenrasp"
+    ],
+    "dish": "Saus, dip & beleg",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vis"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "tonijnsalade",
+    "title": "Tonijnsalade",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "1 à 2 blikjes tonijn",
+      "½ rode ui",
+      "Kappertjes",
+      "½ citroen",
+      "Mayonaise",
+      "Zout, peper"
+    ],
+    "steps": [
+      "Rode ui snipperen, citroenschil raspen. Kappertjes fijn hakken",
+      "Alles samen in een potje doen, rest ingrediënten naar smaak toevoegen"
+    ],
+    "dish": "Saus, dip & beleg",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vis"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "bbq-saus",
+    "title": "BBQ saus",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "100 ml water",
+      "Sap van halve citroen",
+      "1 el mosterd",
+      "2 el azijn",
+      "2 el donkerbruine basterdsuiker",
+      "8 el ketchup",
+      "2 el worcestershire saus",
+      "Scheutje sojasaus",
+      "Zout, peper, uienpoeder, knoflookpoeder, gerookt paprikapoeder, cayennepeper"
+    ],
+    "steps": [
+      "Water, citroensap, azijn, mosterd en bruine suiker mengen en op het vuur laten sudderen (langer is beter) kruiden met peper en zout",
+      "Ketchup, worcestershire, sojasaus, paprikapoeder, cayennepeper, uienpoeder en knoflookpoeder toevoegen. Even doorkoken en dan laten afkoelen"
+    ],
+    "dish": "Saus, dip & beleg",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "algemene-burger-saus",
+    "title": "Algemene burger saus",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "Mayo (veel)",
+      "Ketchup (medium)",
+      "Mosterd (weinig)",
+      "Scheutje augurkensap",
+      "Paar augurkenstukjes",
+      "Zout, peper, uienpoeder, knoflookpoeder, gerookt paprikapoeder, cayennepeper"
+    ],
+    "steps": [
+      "Alles samen pleuren, proeven en ingrediënten toevoegen waar nodig"
+    ],
+    "dish": "Brood & wraps",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "teriyaki-saus",
+    "title": "Teriyaki saus",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "50 ml water",
+      "2 el sojasaus",
+      "3 el mirin",
+      "3 el donkere basterdsuiker",
+      "2 tl maïzena",
+      "1 tl geroosterde sesamolie",
+      "1 teen knoflook",
+      "1-2 el gember",
+      "Snuf MSG"
+    ],
+    "steps": [
+      "Water, sojasaus, mirin, suiker en maïzena mengen en klaarzetten",
+      "Sesamolie opwarmen en de knoflook en gember aanfruiten, daarna het mengsel erbij gieten en laten koken tot een gewenste dikte. Blijven roeren aangezien de suiker kan aanbranden"
+    ],
+    "dish": "Saus, dip & beleg",
+    "cuisine": "Aziatisch / Japans",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "groene-pesto",
+    "title": "Groene pesto",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "Verse basilicum",
+      "Pijnboompitten",
+      "Parmezaanse kaas",
+      "Knoflook",
+      "Zout",
+      "Citroensap",
+      "Extra vierge olijfolie"
+    ],
+    "steps": [
+      "Rooster de pijnboompitten. Begin met het malen van het zout en de knoflook in de keukenmachine",
+      "Voeg alle andere ingrediënten toe naar smaak"
+    ],
+    "dish": "Saus, dip & beleg",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "kruidenboter",
+    "title": "Kruidenboter",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "Roomboter",
+      "1-2 tenen knoflook",
+      "Bieslook en/of peterselie",
+      "Zout",
+      "Optioneel citroensap / rasp"
+    ],
+    "steps": [
+      "Boter op temperatuur laten komen. Knoflook fijn snijden en alles samen pleuren. Als een frisse boter lekkerder is, is citroen een goede toevoeging"
+    ],
+    "dish": "Saus, dip & beleg",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "ingelegde-rode-kool-rode-ui",
+    "title": "Ingelegde rode kool – rode ui",
+    "category": "Beleg, dips en sauzen",
+    "ingredients": [
+      "¼ tot ½ rode kool – 2 rode uien",
+      "250 ml water",
+      "300 ml witte azijn / rijstazijn",
+      "2 el suiker",
+      "1 el zout",
+      "Mosterdzaad, peperkorrels (optioneel)"
+    ],
+    "steps": [
+      "Meng het water, azijn, suiker en zout en verwarm tot alles is opgelost. Snijd ondertussen de rode kool in fijne reepjes / stukken of haal de ui door de mandoline",
+      "Voeg alles samen in een conserveerpot en laat afkoelen tot kamertemperatuur. Daarna in de koelkast zetten, blijft een paar weken goed"
+    ],
+    "dish": "Beleg, dips en sauzen",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "italiaans-broodje",
+    "title": "Italiaans broodje",
+    "category": "Lunch",
+    "ingredients": [
+      "1 focaccia rozemarijn zeezout",
+      "2 tomaten",
+      "100 g Parmezaanse kaas",
+      "40 g rucola",
+      "70 g Arrabiata pesto",
+      "1 bol burrata",
+      "50 g mortadella",
+      "Extra vierge olijfolie",
+      "Zout, peper"
+    ],
+    "steps": [
+      "Bak de focaccia af. Snijd de tomaat in plakken, snijd flinters van de kaas met een dunschiller.",
+      "Snijd de focaccia helemaal open. Besmeer beide kanten met pesto. Verdeel de tomaat, kruid. Verdeel daarover de rucola met olijfolie. Breek de buratta er overheen. Beleg met mortadella en verdeel de kaas erover. Top met de bovenkant van het brood en snijd in kwarten"
+    ],
+    "dish": "Brood & wraps",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "club-sandwich",
+    "title": "Club sandwich",
+    "category": "Lunch",
+    "ingredients": [
+      "Vierkant brood (Casino of iets met meer vezels)",
+      "Mayonaise",
+      "120 g ontbijtspek",
+      "Kropsla",
+      "4 tomaten",
+      "2 el milde mosterd",
+      "100 g kalkoenfilet (rauw om te bakken)",
+      "100 g chips"
+    ],
+    "steps": [
+      "Besmeer beide kanten van de boterhammen met mayonaise en bak goudbruin. Bak het spek in dezelfde pan en haal het spek eruit. Bak de kalkoenfilet. Snijd de tomaten en sla",
+      "Beleg 1 boterham met mosterdmayonaise, sla en kalkoen. Leg er een boterham op, en beleg deze met tomaat en spek. Top af met een laatste boterham en serveer met chips"
+    ],
+    "dish": "Brood & wraps",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "tomatentartaar-met-spicy-mayo",
+    "title": "Tomatentartaar met spicy mayo",
+    "category": "Voorgerechten",
+    "ingredients": [
+      "2 blikken Mutti gepelde tomaten",
+      "1 sjalot",
+      "8 cornichons (kleine augurkjes)",
+      "2 el kappertjes",
+      "Verse platte peterselie",
+      "1 el extra vierge olijfolie",
+      "3 el vegan mayo",
+      "2 tl dijonmosterd",
+      "½ tl tabasco",
+      "Zeezoutvlokken & gerookt paprikapoeder",
+      "Naturel chips"
+    ],
+    "steps": [
+      "Laat tomaten uitlekken en vang het vocht op. Snijd ze in kleine blokjes en laat verder uitlekken",
+      "Snijd ondertussen sjalot, cornichons en kappertjes in kleine stukjes, en hak de peterselie fijn. Meng samen met de tomatenblokjes en olijfolie.",
+      "Voeg het zout en paprikapoeder toe aan de mayonaise. Meng 2 el tomatensap met de mosterd en de tabasco zodat er geen klonters meer zijn",
+      "Serveer het tomatenmengsel als tartaar, met wat puntjes van beide sauzen ernaast. Leg de chips ernaast"
+    ],
+    "dish": "Voorgerechten",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "knolselderijcarpaccio-met-garnalen",
+    "title": "Knolselderijcarpaccio met garnalen",
+    "category": "Voorgerechten",
+    "ingredients": [
+      "1 knolselderij",
+      "6 el extra vierge olijfolie",
+      "1 limoen",
+      "15 g verse platte peterselie, 15 g verse bieslook",
+      "3 el mayonaise",
+      "100 g verse grijze garnalen",
+      "Rucola"
+    ],
+    "steps": [
+      "Schil de knolselderij en snijd in dunne plakken. Besmeer met 3 el olijfolie aan beide kanten en kruid met peper en zout. Grill alle plakken en laat afkoelen",
+      "Rasp de schil van de limoen en pers uit. Doe de peterselie, bieslook, 2 el limoensap en 3 el olijfolie in een hoge beker en pureer met staafmixer tot kruidenolie. Kruiden met peper en zout",
+      "Meng de mayonaise met 1 tl limoensap en 1 tl rasp",
+      "Schep de knolselderij om met de olie en verdeel over de borden. Aftoppen met de mayonaise, garnalen en rucola"
+    ],
+    "dish": "Voorgerechten",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vis"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "authentieke-rag-alla-bolognese",
+    "title": "Authentieke ragù alla Bolognese",
+    "category": "Pasta",
+    "ingredients": [
+      "500 g rundergehakt, 500 g varkensgehakt",
+      "100 g Pancetta",
+      "+/- 3 wortelen – in verhouding",
+      "+/- 4 stengels bleekselderij – in verhouding",
+      "+/- 2-3 uien – in verhouding",
+      "1 klein flesje rode wijn",
+      "1 blikje tomatenpuree (aangelengd met water)",
+      "1 liter rundsbouillon",
+      "Kruidentuiltje (laurierblad, tijm, rozemarijn, oregano, basilicum), peper",
+      "Extra vierge olijfolie",
+      "Verse tagliatelle",
+      "Parmezaanse kaas (+ korst)"
+    ],
+    "steps": [
+      "Snijd de wortelen, selder en ui (soffrito) in gelijke blokjes. Bak het vet van de Pancetta langzaam uit en voeg de soffrito toe",
+      "Bak het gehakt in een aparte pan uit tot het krokant is. Blus de pan af met rode wijn en voeg toe aan de soffrito",
+      "Voeg de bouillon, de aangelengde tomatenpuree, de korst van de parmezaan en het kruidentuiltje toe. Kruid indien nodig bij. Laat zo lang mogelijk sudderen, bij voorkeur de dag ervoor maken",
+      "Kook de tagliatelle, bewaar een mok pastawater. Doe een portie saus bij de tagliatelle in een aparte pan met wat pastawater en serveer met Parmezaan en een scheutje olijfolie",
+      "Kan ook vegetarisch, zonder de pancetta en gehakt. Blus de pan van de soffrito met rode wijn, breng aan de kook. Voeg daarna een blik linzen toe en ga verder bij stap 3"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "lasagne-al-rag",
+    "title": "Lasagne al ragù",
+    "category": "Pasta",
+    "ingredients": [
+      "Ragù of vegetarische ragù(zie vorige pagina)",
+      "50 g roomboter",
+      "60 g bloem",
+      "300 ml volle melk",
+      "Nootmuskaat",
+      "Lasagnebladeren",
+      "Mozzarella",
+      "Parmezaanse kaas"
+    ],
+    "steps": [
+      "Maak de ragù of gebruik overgebleven ragù",
+      "Maak ondertussen de bechamelsaus. Smelt op laag vuur de boter. Meng de bloem erdoor en laat op laag vuur 3 min. gaar worden. Voeg al roerend met een garde de melk in delen toe. Doe pas nieuwe melk erbij wanneer de vorige is opgenomen. Breng aan de kook en laat op laag vuur 2­3 min. zachtjes koken. Kruid met nootmuskaat, peper en zout",
+      "Verwarm de oven op 180 °C. Vet de ovenschaal in, en maak laagjes van de ragù, bechamelsaus, lasagne­bladen en geraspte kaas. Herhaal tot de ovenschaal vol is, of een van de componenten op is. Eindig aan de bovenkant met een laagje bechamelsaus, de rest van de geraspte kaas, en plakken mozzarella. Bak de lasagne 30-35 min. in de oven"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "panlasagne-met-gehakt-en-mozzarella",
+    "title": "Panlasagne met gehakt en mozzarella",
+    "category": "Pasta",
+    "ingredients": [
+      "2 uien",
+      "1 teen knoflook",
+      "200 g wortelen",
+      "300 g half-half gehakt (varken-rund)",
+      "300 g tomaten",
+      "500 g tomatenpassata",
+      "200 ml volle melk",
+      "250 ml water",
+      "12 verse lasagnebladeren",
+      "200 g mozzarella",
+      "15 g verse basilicum",
+      "Extra vierge olijfolie",
+      "Zout, peper, italiaanse kruiden"
+    ],
+    "steps": [
+      "Snipper de ui en snijd de knoflook. Schil en rasp de wortelen grof. Bak de ui en knoflook, voeg het gehakt en de wortel toe en bak een paar minuten mee op hoog vuur",
+      "Snijd de tomaten in blokjes en voeg toe aan de pan, samen met de passata, melk en het water. Kruid met italiaanse kruiden, zout en peper. Breng aan de kook en laat even doorkoken",
+      "Breek/snijd de lasagnebladeren in stukken, en voeg in delen toe aan de saus. Kook tot de pasta gaar is. Hak de basilicum grof en voeg de helft ervan toe aan de pan. Proef en kruid eventueel nog eens, en voeg een scheut olijfolie toe",
+      "Serveer en bestrooi met de mozzarella en de rest van de basilicum en een scheut olijfolie"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "authentieke-pasta-cacio-e-pepe",
+    "title": "Authentieke pasta Cacio e Pepe",
+    "category": "Pasta",
+    "ingredients": [
+      "25 g Pecorino Romano",
+      "Zout en veel verse zwarte peper",
+      "Spaghetti"
+    ],
+    "steps": [
+      "Kook de spaghetti al dente. Rasp de kaas en meng met veel verse zwarte peper in een grote kom / groot bord",
+      "Wanneer de pasta gekookt is, schep rechtstreeks van het water in het bord en de kom. Meng goed door met twee vorken. Schep een beetje pastawater door de pasta. Serveer met extra geraspte Pecorino"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "authentieke-pasta-alla-carbonara",
+    "title": "Authentieke pasta alla Carbonara",
+    "category": "Pasta",
+    "ingredients": [
+      "50 g Guanciale (blokjes)",
+      "1 ei + 1 eierdooier per persoon",
+      "25 g Pecorino Romano",
+      "2 g verse zwarte peper",
+      "Spaghetti"
+    ],
+    "steps": [
+      "Vet van guanciale laten uitbakken op laag vuur. Guanciale eruit halen, deel van het vet bewaren.",
+      "Pasta koken en in een metalen kom de kaas, eieren en peper mengen. Wanneer de pasta bijna gekookt is, een beetje Guanciale-vet en pastawater toevoegen en roeren tot de saus gaat binden",
+      "Pasta in de pan doen, Guanciale blokjes toevoegen en de saus door de pasta roeren. Pastawater toevoegen indien nodig."
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "pasta-zozonna",
+    "title": "Pasta Zozonna",
+    "category": "Pasta",
+    "ingredients": [
+      "50 g Guanciale (blokjes)",
+      "100 g varkensworst (uit vel gehaald)",
+      "1 ui",
+      "1 blikje tomatenpuree (aangelengd met water)",
+      "Chilivlokken",
+      "1 ei + 1 eierdooier per persoon",
+      "25 g Pecorino Romano",
+      "2 g verse zwarte peper",
+      "Eventueel courgette voor extra groenten",
+      "Rigatoni /tagliatelle"
+    ],
+    "steps": [
+      "Vet van guanciale laten uitbakken op laag vuur. Guanciale eruit halen en daarin ui, chilivlokken en tomatenpuree bakken",
+      "Worst toevoegen en bakken. In een andere pan courgette bakken",
+      "Pasta koken en in een metalen kom de kaas, eieren, peper en een lepel pastawater toevoegen en roeren",
+      "Als de pasta gekookt is, alles in de metalen kom samenvoegen en doorroeren tot de saus dikker wordt. Pastawater toevoegen indien nodig"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "authentieke-pasta-alla-norma",
+    "title": "Authentieke pasta alla Norma",
+    "category": "Pasta",
+    "ingredients": [
+      "1 aubergine",
+      "4 tenen knoflook",
+      "15 g verse basilicum",
+      "1 fles Mutti passata",
+      "Verse ricotta (Ricotta Salata), maar mozzarella is ook lekker",
+      "Extra vierge olijfolie",
+      "Zout, peper, chilivlokken",
+      "Spaghetti"
+    ],
+    "steps": [
+      "Verwarm de oven op 180 graden. Snijd de aubergine in de lengte in plakken. Daarna in blokjes. Meng met olijfolie en zout, en rooster in de oven.",
+      "Fruit de knoflook (heel!) in een goeie laag olijfolie, ongeveer 5 min. Voeg de passata en basilicum en chilivlokken toe, kruid en laat met het deksel op de pan sudderen voor 10 min.",
+      "Kook de pasta al dente. Haal de knoflook uit de saus, plet en voeg weer toe. Doe de pasta bij de saus met een een lepel pastawater, en voeg wat grote brokken ricotta toe. Laat even smelten met het deksel op de pan, en serveer met een scheut olijfolie."
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "authentieke-parmigiana-di-melanzane",
+    "title": "Authentieke Parmigiana di Melanzane",
+    "category": "Pasta",
+    "ingredients": [
+      "1 aubergine",
+      "1 bol mozzarella",
+      "50 g Parmezaanse kaas",
+      "1 blik Mutti gepelde tomaten",
+      "2 el tomatenpuree",
+      "1 sjalot",
+      "1 teen knoflook",
+      "Verse basilicum",
+      "Extra vierge olijfolie",
+      "Zout, peper"
+    ],
+    "steps": [
+      "Snipper de sjalot en knoflook. Fruit de sjalot, voeg daarna de knoflook en een goede snuf zout toe. Voeg daarna de tomatenpuree toe en bak even mee. Voeg de basilicum en de blikken tomaten toe (pers fijn met handen of knip met een schaar). Roer goed door en laat pruttelen",
+      "Snijd de aubergine in de lengte in plakken, en bestrijk met olijfolie en zout. Bak goudbruin. Scheur de mozzarella in stukken, en knijp het water er uit.",
+      "Begin met een dun laagje saus in de ovenschaal. Leg daarna afwisselend de aubergine, saus, mozzarella en Parmezaan in laagjes op elkaar tot de ingrediënten op zijn (ten minste een aantal lagen). Bak in de oven op 180 graden voor 30-35 min"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "cannelloni-met-spinazie-ricotta-en-tomatensaus",
+    "title": "Cannelloni met spinazie, ricotta en tomatensaus",
+    "category": "Pasta",
+    "ingredients": [
+      "1 ui",
+      "6 tenen knoflook",
+      "2 blikken Mutti gepelde tomaten",
+      "450 g spinazie",
+      "250 g ricotta",
+      "1 citroen",
+      "1 bol mozzarella",
+      "Parmezaanse kaas",
+      "Pijnboompitjes",
+      "Verse basilicum, verse tijm",
+      "1 tl suiker",
+      "Zout, peper, chilivlokken",
+      "Cannellonibuisjes"
+    ],
+    "steps": [
+      "Begin met de tomatensaus. Bak de ui glazig en voeg 3 geperste tenen knoflook toe. Voeg de tomaten (knijp fijn met handen of knip met schaar), basilicum, tijm en suiker toe. Breng op smaak met peper, zout en chilivlokken. Laat pruttelen voor 10-15 min",
+      "Bak de spinazie tot geslonken (in meerdere keren). Doe de spinazie in een kom met de ricotta, 3 geperste tenen knoflook en 2 el citroensap. Roer en breng op smaak met peper en zout. Verwarm de oven op 200 graden",
+      "Doe een laagje saus in een ovenschaal. Vul de cannellonibuisjes met het ricottamengsel en verdeel de buisjes in de schaal. Giet de overige saus er overheen. Maak af met plakken mozzarella en Parmezaan en bak 25 min in de oven. Rooster de pijnboompitten en serveer"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "pasta-putanesca",
+    "title": "Pasta Putanesca",
+    "category": "Pasta",
+    "ingredients": [],
+    "steps": [],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "pasta-arrabiata",
+    "title": "Pasta Arrabiata",
+    "category": "Pasta",
+    "ingredients": [],
+    "steps": [],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "pasta-al-vodka",
+    "title": "Pasta al vodka",
+    "category": "Pasta",
+    "ingredients": [],
+    "steps": [],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "pasta-aglio-e-olio",
+    "title": "Pasta aglio e olio",
+    "category": "Pasta",
+    "ingredients": [
+      "Extra vierge olijfolie",
+      "3 teentjes knoflook",
+      "Verse peterselie",
+      "Zout, peper, chilivlokken",
+      "Spaghetti"
+    ],
+    "steps": [
+      "Kook de pasta al dente. Warm een bodem olijfolie op in een pan. Bak hierin plakjes knoflook, de steeltjes van de peterselie en de chilivlokken.",
+      "Schep de pasta in de pan, doe er de peterselie bij en een lepel pastawater. Kruid bij en serveer"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "pasta-al-pesto-genovese",
+    "title": "Pasta al pesto Genovese",
+    "category": "Pasta",
+    "ingredients": [
+      "Groene pesto (zie voorgaand recept)",
+      "Trofie pasta",
+      "Eventueel cherrytomaten, rucola en mozzarellabolletjes",
+      "Zout, peper"
+    ],
+    "steps": [
+      "Kook de pasta al dente. Verdeel de pasta over borden, schep er de pesto op en voeg een lepel pastawater toe. Meng tot de pasta bedekt is en kruid met peper",
+      "Serveer zo, of met extra groenten zoals cherrytomaten, rucola en extra mozzarella"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "pastasalade-met-burrata-en-pistache-pesto",
+    "title": "Pastasalade met burrata en pistache pesto",
+    "category": "Pasta",
+    "ingredients": [
+      "40 g gepelde pistachenoten",
+      "30 g verse basilicum",
+      "1 teen knoflook",
+      "40 g Pecorino Romano",
+      "85 g rucola",
+      "1 bol burrata",
+      "Extra vierge olijfolie",
+      "Zout, peper",
+      "Schelpjespasta"
+    ],
+    "steps": [
+      "Kook de pasta al dente. Bewaar wat pastawater en giet af. Schep om met een beetje olie, afkoelen is prima",
+      "Rooster de pistachenoten 2-3 min. Snijd de knoflook in grove stukken en rasp de pecorino. Maal ¾ van de pistachenoten, de basilicum, de knoflook, de kaas en 4 el olijfolie in de keukenmachine tot een pesto. Breng op smaak met peper en zout",
+      "Meng de pasta met pesto, pastawater en rucola. Serveer met de burrata en de rest van de pistachenoten"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "marry-me-pasta",
+    "title": "‘Marry me’ pasta",
+    "category": "Pasta",
+    "ingredients": [
+      "300 g boursin",
+      "500 g cherrytomaten",
+      "250 g champignons",
+      "1 prei",
+      "1 ui",
+      "Zout, peper, basilicum, oregano",
+      "Rigatoni, schelpjespasta of penne"
+    ],
+    "steps": [],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "pasta-met-witte-kool-en-gehakt",
+    "title": "Pasta met witte kool en gehakt",
+    "category": "Pasta",
+    "ingredients": [
+      "½ witte kool",
+      "± 250g gehakt (varken en-of rund)",
+      "1 sjalot",
+      "1 teen knoflook",
+      "100 ml water",
+      "1 kippenbouillonblokje",
+      "100g boter",
+      "Enkele takjes verse tijm",
+      "Parmezaanse kaas",
+      "Zout, peper",
+      "Tagliatelle"
+    ],
+    "steps": [
+      "Snijd de witte kool in reepjes. Kook ze gaar (5 minuten) in water met zout. Kook ook de pasta al dente en giet af",
+      "Bak het gehakt aan in een pan met boter of olijfolie. Breek het een beetje op in de pan, maar laat dan goed karamelliseren. Snijd ondertussen de sjalot en knoflook fijn en fruit aan in een steelpannetje",
+      "Doe 100 ml water bij de sjalot en knoflook en voeg een kippenbouillonblokje toe. Breng aan de kook. Voeg vervolgens de boter toe en mix glad. Roer dan de verse tijm en wat Parmezaanse kaas door de mix",
+      "Meng de pasta, de witte kool en het gehakt goed. Giet daarna de saus eroverheen en voeg een beetje pastawater toe. Maak af met extra Parmezaanse kaas"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "pasta-met-zalm",
+    "title": "Pasta met zalm",
+    "category": "Pasta",
+    "ingredients": [],
+    "steps": [],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vis"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "pasta-met-brie-artisjok-en-parmaham",
+    "title": "Pasta met brie, artisjok en parmaham",
+    "category": "Pasta",
+    "ingredients": [],
+    "steps": [],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "ravioli-met-pastinaak-en-pancetta",
+    "title": "Ravioli met pastinaak en pancetta",
+    "category": "Pasta",
+    "ingredients": [
+      "2 sjalotten",
+      "800 g pastinaak",
+      "2 takjes salieblaadjes",
+      "70 g ongezouten roomboter",
+      "80 g pancetta",
+      "1 tl mosterd",
+      "Zout, peper",
+      "500 g tortelloni (pompoen)"
+    ],
+    "steps": [
+      "Snijd de sjalot in dunne ringen. Schil de pastinaak en snijd in schuine plakjes (halveer de grote plakken). Snijd de helft van de salieblaadjes fijn",
+      "Bak de pastinaak in de helft van de boter, en voeg na 5 min de sjalot en de salie toe. Bak ongeveer 8 min. Kruid met peper en zout",
+      "Kook ondertussen de pasta al dente. Bak in een andere pan zonder vet de pancetta goudbruin, en neem uit de pan. Doe de rest van de boter in de pan van de pancetta, samen met de rest van de salie en de mosterd. Voeg een lepel pastawater toe en kruid indien nodig",
+      "Verdeel de pasta over de borden, samen met de pastinaak. Schenk er de saus over en verkruimel de pancetta"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "tomatenrisotto-met-chorizo-spinazie-en-witte-kaas",
+    "title": "Tomatenrisotto met chorizo, spinazie en witte kaas",
+    "category": "Pasta",
+    "ingredients": [
+      "2 kippenbouillonblokjes, 1 L water",
+      "2 uien",
+      "2 tenen knoflook",
+      "25g ongezouten boter",
+      "300 g risottorijst",
+      "1 blik Mutti tomatenblokjes",
+      "1 chorizo",
+      "300 g spinazie",
+      "Witte kaas",
+      "Peper, oregano, zout indien nodig"
+    ],
+    "steps": [
+      "Kook het water met de bouillon. Snipper de uien en knoflook en fruit een paar minuten in de boter. Voeg de risottorijst toe en bak tot de korrels glazig zijn",
+      "Voeg de tomatenblokjes toe, en roer tot het vocht bijna is opgenomen. Voeg dan de bouillon beetje bij beetje toe tot de rijst gaar is. Kruiden",
+      "Haal het vel van de chorizo en snijd in blokjes. Bak in een pan zonder vet tot krokant en haal uit de pan, laat het vet liggen. Voeg de spinazie toe aan de pan, eventueel in meerdere keren, en laat slinken.",
+      "Voeg 1/3 van de witte kaas direct toe aan de risotto, samen met de spinazie. Serveer en maak af met brokkels witte kaas en de chorizostukjes."
+    ],
+    "dish": "Rijst & bowls",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "champignonrisotto-met-truffeltapenade",
+    "title": "Champignonrisotto met truffeltapenade",
+    "category": "Pasta",
+    "ingredients": [
+      "2 paddenstoelenbouillonblokjes, 1 L water",
+      "2 uien",
+      "2 tenen knoflook",
+      "25g ongezouten boter",
+      "Potje truffeltapenade",
+      "300 g risottorijst",
+      "1 klein flesje witte wijn",
+      "400 g kastanjechampignons",
+      "1 courgette",
+      "Parmezaanse kaas",
+      "Zout, peper, tijm, oregano"
+    ],
+    "steps": [
+      "Kook het water met de bouillon. Snipper de uien en knoflook en fruit een paar minuten in de boter. Voeg de risottorijst toe en bak tot de korrels glazig zijn",
+      "Blus af met de witte wijn, en roer tot het vocht bijna is opgenomen. Voeg dan de bouillon beetje bij beetje toe tot de rijst gaar is. Kruiden",
+      "Snijd de champignons en bak ondertussen in een andere pan met boter goudbruin. Doe hetzelfde met de courgette. Voeg de truffeltapenade toe aan de risotto",
+      "Voeg de champignons toe aan de risotto wanneer deze bijna klaar is, samen met veel Parmezaan. Proef en kruid eventueel bij. 3 van de witte kaas direct toe aan de risotto, samen met de spinazie. Serveer en maak af met brokkels witte kaas en de chorizostukjes."
+    ],
+    "dish": "Rijst & bowls",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "lenterisotto-met-asperges",
+    "title": "Lenterisotto met asperges",
+    "category": "Pasta",
+    "ingredients": [
+      "2-3 sjalotten",
+      "1 el roomboter",
+      "4 tenen knoflook",
+      "300 g risottorijst",
+      "2 groentebouillonblokjes, 1 L water",
+      "1 klein flesje witte wijn",
+      "100 g spinazie",
+      "1 citroen",
+      "Parmezaanse kaas",
+      "200 g groene asperges",
+      "2 bollen burrata",
+      "75 g geroosterde pistachenoten",
+      "Zout en peper"
+    ],
+    "steps": [
+      "Kook het water met de bouillon. Blancheer hierin de spinazie en doe in een hoge maatbeker. Snipper de sjalotten en knoflook en fruit een paar minuten in de boter. Voeg de risottorijst toe en bak tot de korrels glazig zijn",
+      "Blus af met de witte wijn, en roer tot het vocht bijna is opgenomen. Voeg dan de bouillon beetje bij beetje toe tot de rijst gaar is. Kruiden.",
+      "Snijd de asperges in stukken en rasp ondertussen de citroen. Schil en pers hem uit. Doe 1 tl citroenrasp en 1 el citroensap bij de spinazie, samen met een scheutje wijn, peper en zout. Blend tot een glad mengel",
+      "Rasp de Parmezaan en voeg toe aan de risotto. Voeg als laatste het spinaziemengel samen met de stukken asperge toe aan de risotto en laat pruttelen tot de asperges gaar zijn.",
+      "Pel en rooster de pistachenootjes. Serveer de risotto met een halve burrata per persoon de nootjes en nog een beetje citroenrasp"
+    ],
+    "dish": "Rijst & bowls",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "gnocchi-met-mosterdsaus-erwt-en-vega-spekjes",
+    "title": "Gnocchi met mosterdsaus, erwt en (vega) spekjes",
+    "category": "Pasta",
+    "ingredients": [
+      "400 g gnocchi per 2 personen",
+      "Vega spekjes of gerookte spekblokjes",
+      "1 ui",
+      "Platte peterselie",
+      "250 ml kookroom",
+      "3 el mosterd",
+      "250 g tuinerwten (diepvries)",
+      "200 g spinazie",
+      "Zout, peper, uienpoeder, lookpoeder"
+    ],
+    "steps": [
+      "Bak de gnocchi krokant in de pan en kruid met peper. Bak ondertussen de spekjes in een grote pan krokant. Haal de spekjes eruit maar laat het vet zitten",
+      "Bak de uit in de grote spekjespan, voeg daarna de peterselie, room en mosterd toe om de saus te maken. Breng aan de kook, zet daarna het vuur zachter en voeg de erwten en spinazie toe. Kruiden.",
+      "Schep de gnocchi bij de saus en serveer"
+    ],
+    "dish": "Pasta",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch optie"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "gochujang-pinda-noedels",
+    "title": "Gochujang-pinda noedels",
+    "category": "Noedels",
+    "ingredients": [
+      "1 ui",
+      "4 tenen knoflook",
+      "250 g oesterzwammen",
+      "1 paksoi",
+      "1 rode paprika",
+      "1 limoen",
+      "3 el pindakaas 100%",
+      "3 el lichte sojasaus",
+      "3 el gochujang",
+      "3 tl sesamolie",
+      "2 el honing",
+      "200 ml kokend water",
+      "Pinda’s",
+      "Bosui",
+      "Dikke noedels (Knife cut, of Udon)",
+      "Zout, peper, koriander"
+    ],
+    "steps": [
+      "Snipper de ui, het witte deel van de bosui en knoflook, scheur de oesterzwammen en snijd de paprika en paksoi. Kook ondertussen de noedels",
+      "Meng de gochujang, pindakaas, sojasaus, sesamolie, honing en limoensap in een kom en roer door tot een geheel. Fruit de knoflook en ui in een scheutje sesamolie, bak daarna de paprika mee. Kruid",
+      "Voeg dan de oesterzwammen en paksoi toe en bak kort mee. Schep de saus erbij, samen met het water. Voeg de noedels toe en roer goed door. Kruid eventueel nog bij",
+      "Serveer met het groene deel van de bosui en pinda’s"
+    ],
+    "dish": "Noedels",
+    "cuisine": "Aziatisch / Koreaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "tonkotsu-ramen",
+    "title": "Tonkotsu ramen",
+    "category": "Noedels",
+    "ingredients": [
+      "Pindakaas",
+      "Rijstazijn (of azijn)"
+    ],
+    "steps": [],
+    "dish": "Noedels",
+    "cuisine": "Aziatisch / Japans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "vegan-miso-ramen",
+    "title": "Vegan miso ramen",
+    "category": "Noedels",
+    "ingredients": [
+      "Pindakaas",
+      "Rijstazijn (of azijn)"
+    ],
+    "steps": [],
+    "dish": "Noedels",
+    "cuisine": "Aziatisch / Japans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "thaise-rode-curry",
+    "title": "Thaise rode curry",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "Olie",
+      "1 rode ui",
+      "Jalapenos naar smaak",
+      "3 teentjes look",
+      "1 grote aubergine",
+      "3 eetlepels rode currypasta",
+      "1 oranje paprika",
+      "1 eetlepel bruine suiker",
+      "400 ml kokosmelk",
+      "790 g tomatenstukjes",
+      "380 g kikkererwten",
+      "140g verse spinazie",
+      "Bruine rijst",
+      "Zout & peper"
+    ],
+    "steps": [
+      "Snijd de ui, de knoflook, de aubergine, de paprika en de jalapeno in stukjes. Laat de kikkererwten even uitdruppen in een vergiet. Was de spinazie.",
+      "Smelt de kokosolie in een grote wok. Bak de ui en de knoflook aan in de pan, voeg er daarna de jalapeno aan toe. Kook ondertussen de rijst",
+      "Voeg nu ook de aubergine en de paprika toe in de pan en bak deze mee.",
+      "Als alle groenten bijna gaar zijn, voeg je de currypasta en de bruine suiker toe. Bak dit even mee in de pan. Giet nu de kokosmelk in de pan en laat koken.",
+      "Voeg nu de tomatenstukjes en de kikkererwten toe aan het gerecht. Laat dit een 5-tal minuutjes op het vuur staan.",
+      "Als het gerecht begint te sudderen, voeg je stillaan de spinazie toe. Als de spinazie slinkt, dan haal je de pan van het vuur."
+    ],
+    "dish": "Rijst, couscous, quinoa",
+    "cuisine": "Aziatisch / Thais",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "dal",
+    "title": "Dal",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "Rode linzen",
+      "1 bloemkool",
+      "2 liter water",
+      "2 blikken tomatenblokjes",
+      "Neutrale olie",
+      "1 grote ui",
+      "6 tenen knoflook",
+      "1 el geraspte gember",
+      "2 groene chili’s",
+      "1 el Indian curry powder",
+      "1 tl mosterdzaad, koriander",
+      "½ tl komijn",
+      "Zout",
+      "Creme fraiche",
+      "Rijst",
+      "Eventueel naan"
+    ],
+    "steps": [
+      "Rooster bloemkool in de oven (30 min, 200 graden C) met dezelfde kruiden. Intussen rijst en linzen koken.",
+      "Olie in een grote pan met de ui, knoflook en gember. Daarna alle kruiden toevoegen en even aanbakken. Tomatenblokjes toevoegen.",
+      "Linzen toevoegen aan tomatenmengsel. Eventueel bij kruiden",
+      "Serveren met rijst, bloemkool en eventueel creme fraiche voor frisheid"
+    ],
+    "dish": "Rijst, couscous, quinoa",
+    "cuisine": "Aziatisch / Indiaas",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "gevulde-paprika-met-mediterraanse-rijst",
+    "title": "Gevulde paprika met Mediterraanse rijst",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "1 rode ui",
+      "2 wortels",
+      "3 teentjes look",
+      "2 tomaten",
+      "4 paprika’s",
+      "1 blikje tomatenpuree",
+      "Olijfolie",
+      "Geraspte kaas",
+      "Zout en peper",
+      "Paprikapoeder, chilipoeder en komijn",
+      "1 schaal vegetarisch gehakt",
+      "Rijst",
+      "Zure room"
+    ],
+    "steps": [
+      "Snijd alle groenten, behalve de paprika, in blokjes.",
+      "Snijd de kroon van de paprika en hol deze uit. De kroon kan nog in blokjes gesneden worden",
+      "Stoof de ui, look en het gehakt aan in een grote pan. Als het gehakt gebakken kan de wortel erbij",
+      "Voeg dan de paprika en daarna de tomaat en de tomatenpuree toe",
+      "Kook de gewone rijst gaar. Voeg de gare rijst daarna toe aan het mengsel.",
+      "Kruid dit mengsel goed bij met alle bijhorende kruiden die hierboven geschreven staan.",
+      "Voeg nu de uncle ben zakjes toe aan het gerecht (deze zijn al gaar). Roer alles goed door elkaar.",
+      "Vul de paprika met de rijst en bestrooi met kaas. Zet in een voorverwarmde oven, bedekt met zilverfolie, voor 20 min op 180 graden. Haal daarna de folie eraf en zet terug in de oven voor 10 minuten op 210 graden.",
+      "Serveer eventueel met guacamole en zure room op de kaas."
+    ],
+    "dish": "Rijst & bowls",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "pok-bowl-met-zalm",
+    "title": "Pokébowl met zalm",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "150 gram rijst",
+      "1/4 komkommer",
+      "75 gram kip",
+      "1,5 eetlepel mayonaise",
+      "1,5 eetlepel creme fraiche",
+      "Halve rode ui",
+      "50 gram rucola"
+    ],
+    "steps": [],
+    "dish": "Rijst & bowls",
+    "cuisine": "Aziatisch / Japans",
+    "diet": [
+      "Vis"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "egg-fried-rice",
+    "title": "Egg fried rice",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "Sesamolie",
+      "Rijst (liefst over van ervoor)",
+      "Lente ui",
+      "Knoflook",
+      "Gember",
+      "Wortel, klein gesneden",
+      "Rode paprika, klein gesneden",
+      "Erwtjes",
+      "Mais",
+      "Soja saus",
+      "Ketjap manis",
+      "Peper",
+      "Ei",
+      "Kip",
+      "Tofu",
+      "Sambal"
+    ],
+    "steps": [
+      "Bak het witte deel van de lente ui, look en gember in sesamolie",
+      "Voeg daarna de wortel toe en laat deze even garen. Voeg daarna de paprika toe",
+      "Bak eventueel de kip/tofu/eieren",
+      "Voeg de mais en de erwtjes toe",
+      "Voeg de gekookte rijst toe samen met de eventuele vlees/vega opties",
+      "Voeg soja saus, ketjap en peper toe naar smaak, en eventueel wat sambal voor pit. Dresseer met groen van lente ui"
+    ],
+    "dish": "Rijst, couscous, quinoa",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "burrito-bowl",
+    "title": "Burrito bowl",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "Sla",
+      "Bruine rijst",
+      "Tortilla chips",
+      "2 el limoensap",
+      "2 el appel cider azijn",
+      "1 el mosterd",
+      "2 tl maple syrup",
+      "Peper en komijn",
+      "Olijfolie",
+      "Knoflook",
+      "Walnoten",
+      "Linzen (groot blik)",
+      "Blik tomatenblokjes",
+      "Oregano, komijn, zout, cayennepeper",
+      "Kidneybonen",
+      "Mais",
+      "Tomaat",
+      "Rode ui",
+      "Koriander (vers of droog) en zout",
+      "Limoensap",
+      "Avocado’s",
+      "Rode ui",
+      "Jalapeno’s",
+      "Koriander (vers of droog) en zout",
+      "Limoensap"
+    ],
+    "steps": [
+      "Dressing:",
+      "Voeg alle elementen toe in een kommetje en meng. Verander zuur/zoet/zout naar smaak",
+      "‘Vlees’:",
+      "Pers de look en bruin lichtjes in de pan",
+      "Hak de walnoten fijn en rooster deze samen met de look",
+      "Voeg de linzen, de tomatenblokjes en de kruiding toe, laat even door bakken",
+      "Salade:",
+      "Voeg de koude kidneybonen, mais, tomaat en een beetje rode uit toe in een kom",
+      "Werk af met kruiding en een beetje limoensap",
+      "Guacamole:",
+      "Schil en plet de avocado’s in een kom, voeg rode ui, jalapeno, koriander, zout en limoensap naar smaak toe",
+      "Opbouw van de bowl:",
+      "Kook de rijst en snij de sla in reepjes. Neem een handje tortillachips en leg deze samen met de rijst en de sla in partjes in de bowl",
+      "Voeg de salade van de bonen en het ‘vlees’ toe in elk een partje",
+      "Besprenkel de sla met dressing. Leg in het midden een grote lepel guacamole voor de afwerking"
+    ],
+    "dish": "Rijst & bowls",
+    "cuisine": "Amerikaans / Mexicaans",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "mediterraanse-rijst-met-kikkererwt-en-boerenkool",
+    "title": "Mediterraanse rijst met kikkererwt en boerenkool",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "Olijfolie",
+      "Quinoa (4 zakjes voor 4 personen)",
+      "1 ui",
+      "1 teen look",
+      "uit blik",
+      "Chilipoeder, komijn, oregano, zout en peper",
+      "Een halve limoen",
+      "Veel avocado (2 voor 4 personen)"
+    ],
+    "steps": [
+      "Snijd de ui en look fijn. Laat de mais uitlekken in een vergiet.",
+      "Verhit de pan en doe er olijfolie in. Als de pan warm is doe je er de ui, look en mais bij. Laat dit 7 à 8 minuutjes goed aanbakken.",
+      "Doe water in een pot en kook hier de quinoa in gaar.",
+      "Voeg de tomatenblokjes en de kidneybonen toe aan de groenten",
+      "Als de quinoa gaar is voeg je de kruiden toe en doe je wat limoensap over het gerecht. Roer alles nu goed onder elkaar.",
+      "Snijd de avocado in blokjes en garneer."
+    ],
+    "dish": "Rijst & bowls",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "pilav-met-aubergine-en-druiven",
+    "title": "Pilav met aubergine en druiven",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "Olijfolie",
+      "Quinoa (4 zakjes voor 4 personen)",
+      "1 ui",
+      "1 teen look",
+      "uit blik",
+      "Chilipoeder, komijn, oregano, zout en peper",
+      "Een halve limoen",
+      "Veel avocado (2 voor 4 personen)"
+    ],
+    "steps": [
+      "Snijd de ui en look fijn. Laat de mais uitlekken in een vergiet.",
+      "Verhit de pan en doe er olijfolie in. Als de pan warm is doe je er de ui, look en mais bij. Laat dit 7 à 8 minuutjes goed aanbakken.",
+      "Doe water in een pot en kook hier de quinoa in gaar.",
+      "Voeg de tomatenblokjes en de kidneybonen toe aan de groenten",
+      "Als de quinoa gaar is voeg je de kruiden toe en doe je wat limoensap over het gerecht. Roer alles nu goed onder elkaar.",
+      "Snijd de avocado in blokjes en garneer."
+    ],
+    "dish": "Rijst & bowls",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "rijstsalade-met-tonijn-dillesaus",
+    "title": "Rijstsalade met tonijn-dillesaus",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "300 g witte rijst",
+      "600 g diepvries gebroken sperziebonen",
+      "100 g kappertjes",
+      "320 g tonijn uit blik (zonnebloemolie)",
+      "4 el mayonaise",
+      "10 g verse dille",
+      "2 sjalotten",
+      "120 g (semi-)zongedroogde tomaten",
+      "20 g pijnboompitten",
+      "Zout, peper"
+    ],
+    "steps": [
+      "Kook de rijst en kook de laatste 5 min ook de sperziebonen in dezelfde pan. Giet af, afkoelen maakt niet uit. Rooster de pijnboompitten",
+      "Laat de kappertjes uitlekken, maar vang het vocht op. Doe de helft van de kappertjes, inclusief vocht, de helft van de tonijn, inclusief de olie, mayonaise en de helft van de dille in een maatbeker en pureer met de staafmixer tot een gladde saus. Kruid met peper en zout",
+      "Snipper de sjalot en snijd de tomaten en de rest van de dille fijn. Laat de andere helft van de tonijn uitlekken. Meng een derde van de saus met de rijst, tonijn, sjalot, tomaatjes en de rest van de kappertjes.",
+      "Serveer met de rest van de saus, bestrooi met de dille en pijnboompitten."
+    ],
+    "dish": "Rijst & bowls",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vis"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "southwest-quinoa",
+    "title": "Southwest quinoa",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "Olijfolie",
+      "Quinoa (4 zakjes voor 4 personen)",
+      "1 ui",
+      "1 teen look",
+      "300g mais uit blik",
+      "200g kidneybonen uit blik",
+      "400g tomatenblokjes uit blik",
+      "Chilipoeder, komijn, oregano, zout en peper",
+      "Een halve limoen",
+      "Veel avocado (2 voor 4 personen)"
+    ],
+    "steps": [
+      "Snijd de ui en look fijn. Laat de mais uitlekken in een vergiet.",
+      "Verhit de pan en doe er olijfolie in. Als de pan warm is doe je er de ui, look en mais bij. Laat dit 7 à 8 minuutjes goed aanbakken.",
+      "Doe water in een pot en kook hier de quinoa in gaar.",
+      "Voeg de tomatenblokjes en de kidneybonen toe aan de groenten",
+      "Als de quinoa gaar is voeg je de kruiden toe en doe je wat limoensap over het gerecht. Roer alles nu goed onder elkaar.",
+      "Snijd de avocado in blokjes en garneer."
+    ],
+    "dish": "Rijst & bowls",
+    "cuisine": "Amerikaans / Mexicaans",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "parelcouscoussalade-met-hot-honey-haloumi",
+    "title": "Parelcouscoussalade met hot-honey haloumi",
+    "category": "Rijst, couscous, quinoa",
+    "ingredients": [
+      "300 g parelcouscous",
+      "1 groentebouillonblokjes",
+      "7 el olijfolie extra vierge",
+      "1 citroen",
+      "500 g snoeptomaten",
+      "1 rode ui",
+      "2 el kappertjes",
+      "15 g verse dille",
+      "15 g verse peterselie",
+      "2 el rodewijnazijn (of iets vergelijkbaars)",
+      "4 el honing",
+      "1 komkommer",
+      "2 tenen knoflook",
+      "500 g Griekse yoghurt",
+      "40 g pijnboompitten",
+      "225g haloumi",
+      "2 nectarines",
+      "Zout, peper, chilivlokken"
+    ],
+    "steps": [
+      "Kook de parelcouscous met het bouillonblokje. Giet af en meng met 1 el olie. Zet aan de kant. Rooster de pijnboompitten.",
+      "Rasp de citroenschil en pers hem uit. Halveer de tomaatjes en doe in een kom. Snipper de rode ui, kappertjes, dille en peterselie en meng met de tomaatjes. Doe het azijn, 2 el honing, 3 el olie, 1 el citroensap en 1 tl citroenrasp in de kom. Voeg de couscous toe en meng goed. Kruid met peper en zout.",
+      "Maak een tzatziki. Halveer de komkommers in de lengte, schep de zaadlijsten eruit en rasp grof. Laat uitlekken. Rasp de knoflook fijn en meng met de yoghurt, 1 el olie, 1 el citroensap en de komkommer. Kruid af naar smaak",
+      "Snijd de haloumi in plakjes. In een diep bord, meng de olie, honing en chilivlokken. Bedek de plakjes haloumi hierin in bak in een grillpan (kan snel aanbranden!)",
+      "Snijd de nectarine in plakjes. Servees de couscous met haloumi, pijnboompitten, een grote lepel tzatziki en de nectarineplakjes."
+    ],
+    "dish": "Rijst & bowls",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "traybake-met-zoete-aardappel",
+    "title": "Traybake met zoete aardappel",
+    "category": "Aardappel",
+    "ingredients": [
+      "1 kg zoete aardappelblokjes",
+      "1 broccoli",
+      "Look",
+      "150 g Griekse yoghurt",
+      "30 g verse peterselie",
+      "Kleine schaal vega gehaktballetjes",
+      "Zout en peper"
+    ],
+    "steps": [
+      "Doe de zoete aardappel, de broccoli en de gehaktballetjes op een ovenschaal met bakpapier. Besprenkel met olijfolie, 1 teen geperste knoflook, zout en peper",
+      "Bak de schotel 25 min op 200 graden in een voorverwarmde oven",
+      "Meng de Griekse yoghurt en peterselie en pers er 2 tenen knoflook bij"
+    ],
+    "dish": "Aardappelgerecht",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch optie"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "fiesta-potatoes",
+    "title": "Fiesta potatoes",
+    "category": "Aardappel",
+    "ingredients": [
+      "400 g aardappel",
+      "1 tofu blok",
+      "2 paprika’s",
+      "1 rode ui",
+      "Zout, peper",
+      "1 tsp komijn, paprikapoeder, koriander",
+      "BBQ saus",
+      "Avocado",
+      "Spicy mayo (mayo + sriracha)"
+    ],
+    "steps": [
+      "Alles choppen en op de bakplaat leggen. Tofu door de rasp halen (dikke stukjes).",
+      "Alles besprenkelen met olie en kruiden. Bakken op 200 graden C voor 30 min de schotel 25 min op 200 graden in een voorverwarmde oven",
+      "Uit de oven halen, tofu mixen met BBQ saus en serveren met spicy mayo en avocado"
+    ],
+    "dish": "Aardappelgerecht",
+    "cuisine": "Amerikaans / Mexicaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "roti",
+    "title": "Roti",
+    "category": "Aardappel",
+    "ingredients": [
+      "5 tenen knoflook",
+      "250 g zelfrijzend bakmeel",
+      "500 g kipdijfilet",
+      "2 uien",
+      "2 tomaten",
+      "40 g Roti masalakruiden",
+      "1 kippenbouillonblokje",
+      "400 ml water",
+      "1 adjuma peper",
+      "300 g vastkokende aardappelen",
+      "4 eieren",
+      "1 bos kousenband",
+      "Komijn",
+      "Arachideolie",
+      "Zout, peper"
+    ],
+    "steps": [
+      "Begin met de roti pannenkoeken. Snijd 1 teen knoflook, meng het met het zelfrijzend bakmeel, ½ tl zout, 3 el arachideolie, 1 tl komijn en 150 ml lauwwarm water. Kneed tot een deeg en laat rijzen",
+      "Snijd de kip in blokjes en bak 5 min op hoog vuur (ook in arachideolie). Snipper de uien en knoflook en snijd de tomaten in blokjes. Schep de kip uit de pan, bak de helft van de knoflook en ui een minuutje in de pan",
+      "Voeg de masalakruiden en nog 1 tl komijn toe aan de pan en bak voor 30 seconden mee. Voeg de tomatenblokjes, het bouillonblokje en nog 150 ml water toe, en breng roerend aan de kook. Voeg de kip en peper toe en laat met deksel op de pan voor ongeveer 40 min sudderen.",
+      "Schil de aardappelen en snijd in blokjes van ongeveer 2x2 cm. Voeg ze de laatste 20 min toe aan de kip. Kook ondertussen de eieren zacht.",
+      "Vorm 4 balletjes van het rotideeg, sla plat en rol uit tot een grote cirkel. Bestrijk een grote pan met arachideolie en leg er een roti in. Bestrijk ook de bovenkant met olie, draai om en bak. Herhaal met de andere roti’s",
+      "Snijd de kousenband in kleine stukjes. Bak de rest van de ui apart, voeg nog 100 ml water en voeg de kousenband toe. Haal de peper uit de kip, en serveer met de roti, de kousenband en eieren"
+    ],
+    "dish": "Aardappel",
+    "cuisine": "Surinaams",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "stoofvlees",
+    "title": "Stoofvlees",
+    "category": "Aardappel",
+    "ingredients": [
+      "400 g aardappel",
+      "1 tofu blok",
+      "2 paprika’s",
+      "1 rode ui",
+      "Zout, peper",
+      "1 tsp komijn, paprikapoeder, koriander",
+      "BBQ saus",
+      "Avocado",
+      "Spicy mayo (mayo + sriracha)"
+    ],
+    "steps": [
+      "Alles choppen en op de bakplaat leggen. Tofu door de rasp halen (dikke stukjes).",
+      "Alles besprenkelen met olie en kruiden. Bakken op 200 graden C voor 30 min de schotel 25 min op 200 graden in een voorverwarmde oven",
+      "Uit de oven halen, tofu mixen met BBQ saus en serveren met spicy mayo en avocado"
+    ],
+    "dish": "Aardappel",
+    "cuisine": "Europees / Belgisch",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "jackfruit-ragout-pasteitjes",
+    "title": "Jackfruit ragout - pasteitjes",
+    "category": "Aardappel",
+    "ingredients": [
+      "6 plakjes bladerdeeg uit de diepvries (met margarine)",
+      "250g sjalot",
+      "50g margarine",
+      "2 laurierblaadjes",
+      "2 kruidnagels",
+      "550g jackfruit in blik",
+      "1 groentebouillonblokje",
+      "30g bloem",
+      "1 tl maggi smaakverfijner",
+      "1 el appelstroop",
+      "Zout, peper, tijm",
+      "Muffinvorm"
+    ],
+    "steps": [
+      "Oven voorverwarmen op 180 graden. Plakjes bladerdeeg licht ontdooien en in 4 snijden. Overlappend 4 plakjes in een ingevette muffinvorm leggen en de bakjes 25 min blind bakken. Daarna nog 5 min zonder bakbonen oid bakken.",
+      "Sjalotten in halve ringen snijden en bakken in de margarine samen met de laurier, de kruidnagels en tijm",
+      "Spoel de jackfruit af en laat uitlekken. Scheur/snijd het in stukjes en voeg toe aan de sjalotten. Kruid met peper. Maak ondertussen een halve liter bouillon.",
+      "Voeg de bloem toe aan het sjalottenmengel en laat een paar minuten gaar worden om een roux te maken. Voeg de appelstroop en Maggi toe, en daarna ook beetje bij beetje de bouillon. Laat even inkoken",
+      "Haal de laurier en kruidnagel uit het mengsel, kruid indien nodig bij en serveer de ragout in de bladerdeeg bakjes"
+    ],
+    "dish": "Aardappel",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "bloemkoolcurry-met-aardappel",
+    "title": "Bloemkoolcurry met aardappel",
+    "category": "Aardappel",
+    "ingredients": [
+      "400 g aardappel",
+      "1 tofu blok",
+      "2 paprika’s",
+      "1 rode ui",
+      "Zout, peper",
+      "1 tsp komijn, paprikapoeder, koriander",
+      "BBQ saus",
+      "Avocado",
+      "Spicy mayo (mayo + sriracha)"
+    ],
+    "steps": [
+      "Alles choppen en op de bakplaat leggen. Tofu door de rasp halen (dikke stukjes).",
+      "Alles besprenkelen met olie en kruiden. Bakken op 200 graden C voor 30 min de schotel 25 min op 200 graden in een voorverwarmde oven",
+      "Uit de oven halen, tofu mixen met BBQ saus en serveren met spicy mayo en avocado"
+    ],
+    "dish": "Aardappelgerecht",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "andijviestamppot-met-zelfgemaakte-gehaktballen",
+    "title": "Andijviestamppot met zelfgemaakte gehaktballen",
+    "category": "Aardappel",
+    "ingredients": [
+      "400 g aardappel",
+      "1 tofu blok",
+      "2 paprika’s",
+      "1 rode ui",
+      "Zout, peper",
+      "1 tsp komijn, paprikapoeder, koriander",
+      "BBQ saus",
+      "Avocado",
+      "Spicy mayo (mayo + sriracha)"
+    ],
+    "steps": [
+      "Alles choppen en op de bakplaat leggen. Tofu door de rasp halen (dikke stukjes).",
+      "Alles besprenkelen met olie en kruiden. Bakken op 200 graden C voor 30 min de schotel 25 min op 200 graden in een voorverwarmde oven",
+      "Uit de oven halen, tofu mixen met BBQ saus en serveren met spicy mayo en avocado"
+    ],
+    "dish": "Aardappelgerecht",
+    "cuisine": "Europees / Nederlands",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "knolselder-gratin-met-brie",
+    "title": "Knolselder gratin met brie",
+    "category": "Aardappel",
+    "ingredients": [
+      "400 g aardappel",
+      "1 tofu blok",
+      "2 paprika’s",
+      "1 rode ui",
+      "Zout, peper",
+      "1 tsp komijn, paprikapoeder, koriander",
+      "BBQ saus",
+      "Avocado",
+      "Spicy mayo (mayo + sriracha)"
+    ],
+    "steps": [
+      "Alles choppen en op de bakplaat leggen. Tofu door de rasp halen (dikke stukjes).",
+      "Alles besprenkelen met olie en kruiden. Bakken op 200 graden C voor 30 min de schotel 25 min op 200 graden in een voorverwarmde oven",
+      "Uit de oven halen, tofu mixen met BBQ saus en serveren met spicy mayo en avocado"
+    ],
+    "dish": "Aardappel",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "linzen-aardappelstoof-met-gekarameliseerde-wortel",
+    "title": "Linzen-aardappelstoof met gekarameliseerde wortel",
+    "category": "Aardappel",
+    "ingredients": [
+      "125 g gerookte spekreepjes",
+      "1 ui",
+      "2 tenen knoflook",
+      "1 prei",
+      "400 g tomatenblokjes",
+      "500 g iets kruimige aardappelen",
+      "800 g linzen in blik",
+      "15 g verse tijm",
+      "200 g wortelen",
+      "500 ml water",
+      "1 el balsamicocrème",
+      "Zout, peper",
+      "Afbakbroodjes voor erbij"
+    ],
+    "steps": [
+      "Bak de spekreepjes zonder vet krokant in een grote pan. Snijd ondertussen de ui en knoflook. Snijd de prei in halve ringen en was grondig. Voeg toe aan de spekjes en bak even mee. Voeg de tomatenblokjes toe",
+      "Schil de aardappelen en snijd in blokjes. Giet de linzen af, spoel af en laat uitlekken. Voeg de aardappelen en 2/3 van de tijm en het water toe aan de pan met groenten en spekjes, en stoof in 45 min gaar. Voeg de laatste 5 min de linzen toe.",
+      "Bak de broodjes in de oven. Schil en snijd de wortelen in schuine plakken. Kook gaar in 4 min en git af.",
+      "Bak de wortelen 5 min en voeg dan de balsamicocrème toe, laat even karamelliseren.",
+      "Serveer de stoof met de wortelen, wat takjes tijm en de broodjes"
+    ],
+    "dish": "Aardappelgerecht",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "arayes",
+    "title": "Arayes",
+    "category": "Wraps, broodjes, burgers, plaattaart",
+    "ingredients": [
+      "Rode linzen",
+      "Bloemkool",
+      "8 cups water",
+      "2 blikken tomatenblokjes",
+      "Neutrale olie",
+      "1 grote ui",
+      "6 tenen knoflook",
+      "1 tbsp geraspte gember",
+      "2 groene chili’s",
+      "1 el Indian curry powder",
+      "1 tl mosterdzaad, koriander",
+      "½ tl komijn",
+      "Zout",
+      "Creme fraiche",
+      "Rijst",
+      "Eventueel naan"
+    ],
+    "steps": [
+      "Rooster bloemkool in de oven (30 min, 200 graden C) met dezelfde kruiden. Intussen rijst en linzen koken.",
+      "Olie in een grote pan met de ui, knoflook en gember. Daarna alle kruiden toevoegen en even aanbakken. Tomatenblokjes toevoegen.",
+      "Linzen toevoegen aan tomatenmengsel. Eventueel bij kruiden",
+      "Serveren met rijst, bloemkool en eventueel creme fraiche voor frisheid"
+    ],
+    "dish": "Brood & wraps",
+    "cuisine": "Aziatisch / Indiaas",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "turks-brood-pizza-met-worst-en-aubergine",
+    "title": "Turks brood pizza met worst en aubergine",
+    "category": "Wraps, broodjes, burgers, plaattaart",
+    "ingredients": [
+      "Rode linzen",
+      "Bloemkool",
+      "8 cups water",
+      "2 blikken tomatenblokjes",
+      "Neutrale olie"
+    ],
+    "steps": [],
+    "dish": "Brood & wraps",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "belegde-naan-met-kip",
+    "title": "Belegde naan met kip",
+    "category": "Wraps, broodjes, burgers, plaattaart",
+    "ingredients": [
+      "Rode linzen",
+      "Bloemkool",
+      "8 cups water",
+      "2 blikken tomatenblokjes",
+      "Neutrale olie"
+    ],
+    "steps": [],
+    "dish": "Brood & wraps",
+    "cuisine": "Aziatisch / Indiaas",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "pompengalette",
+    "title": "Pompengalette",
+    "category": "Wraps, broodjes, burgers, plaattaart",
+    "ingredients": [
+      "Rode linzen",
+      "Bloemkool",
+      "8 cups water",
+      "2 blikken tomatenblokjes",
+      "Neutrale olie"
+    ],
+    "steps": [],
+    "dish": "Brood & wraps",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "halloumi-shoarma-op-flatbread",
+    "title": "Halloumi shoarma op flatbread",
+    "category": "Wraps, broodjes, burgers, plaattaart",
+    "ingredients": [
+      "Rode linzen",
+      "Bloemkool",
+      "8 cups water",
+      "2 blikken tomatenblokjes",
+      "Neutrale olie"
+    ],
+    "steps": [],
+    "dish": "Brood & wraps",
+    "cuisine": "Midden-Oosters",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "shakshuka",
+    "title": "Shakshuka",
+    "category": "Wraps, broodjes, burgers, plaattaart",
+    "ingredients": [
+      "Rode linzen",
+      "Bloemkool",
+      "8 cups water",
+      "2 blikken tomatenblokjes",
+      "Neutrale olie"
+    ],
+    "steps": [],
+    "dish": "Wraps, broodjes, burgers, plaattaart",
+    "cuisine": "Midden-Oosters",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "wraps-met-linzen-gehakt",
+    "title": "Wraps met linzen ’gehakt’",
+    "category": "Wraps, broodjes, burgers, plaattaart",
+    "ingredients": [
+      "Linzen (400g)",
+      "Zongedroogde tomaat",
+      "Stam van een broccoli, fijn geraspt",
+      "Rode ui",
+      "Look",
+      "Tomatenpuree",
+      "Komijn, gerookt paprikapoeder, zout en peper",
+      "Sojasaus",
+      "Slamix",
+      "Limoen",
+      "Sriracha",
+      "Tortilla’s"
+    ],
+    "steps": [
+      "Bak de ui, look en zongedroogde tomaat in een pan",
+      "Voeg de geraspte broccoli en de linzen toe. Laat even bakken",
+      "Voeg de tomatenpuree, sojasaus en kruiden toe. Besprenkel met limoensap",
+      "Serveer tussen een tortilla met sla en sriracha"
+    ],
+    "dish": "Brood & wraps",
+    "cuisine": "Amerikaans / Mexicaans",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "ultieme-vega-burrito-s",
+    "title": "Ultieme vega burrito’s",
+    "category": "Wraps, broodjes, burgers, plaattaart",
+    "ingredients": [
+      "Linzen (400g)",
+      "Zongedroogde tomaat"
+    ],
+    "steps": [],
+    "dish": "Brood & wraps",
+    "cuisine": "Amerikaans / Mexicaans",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "plaattaart-met-rode-kool-appel-en-brie",
+    "title": "Plaattaart met rode kool, appel en brie",
+    "category": "Wraps, broodjes, burgers, plaattaart",
+    "ingredients": [
+      "Linzen (400g)",
+      "Zongedroogde tomaat"
+    ],
+    "steps": [],
+    "dish": "Brood & wraps",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vegetarisch",
+      "Vegan"
+    ],
+    "source": "",
+    "incomplete": true
+  },
+  {
+    "id": "preiplaattaart-met-prosciutto",
+    "title": "Preiplaattaart met prosciutto",
+    "category": "Wraps, broodjes, burgers, plaattaart",
+    "ingredients": [
+      "1 rol vers bladerdeeg",
+      "1 citroen",
+      "250 g ricotta",
+      "600 g prei",
+      "1 ei",
+      "50 g hazelnoten",
+      "1 tl komijnzaad",
+      "70 g prosciutto crudo",
+      "Zeezoutvlokken, zout, peper"
+    ],
+    "steps": [
+      "Verwarm de oven op 200 graden. Rol het bladerdeeg uit over een bakplaats en snijd een randje van ongeveer 2 cm (niet helemaal door het deeg). Prik gaatjes in het deeg en bak 5-10 min",
+      "Rasp de schil van de citroen en pers de helft uit. Meng de ricotta met 1 el citroensap en de helft van de rasp, kruid met peper en zout.",
+      "Halveer de preien in de lengte, snijd halve ringetjes en was grondig. Dep droog en bak in de pan voor een paar minuten",
+      "Haal het bladerdeeg uit de oven, verdeel het ricottamengsel en bak nog ca. 10 min",
+      "Klop een ei los. Haal het deeg uit de oven, en verdeel de prei en hazelnoten over het ricottamengsel. Bestrijk de rand van het deeg met ei en bestrooi met komijnzaad, zeezoutvlokken en kruid alles met peper. Bak nog 5 min.",
+      "Haal de plaattaart uit de oven, verdeel de prosciutto erover en de citroenrasp en serveer"
+    ],
+    "dish": "Brood & wraps",
+    "cuisine": "Overig / Internationaal",
+    "diet": [
+      "Vlees"
+    ],
+    "source": "",
+    "incomplete": false
+  },
+  {
+    "id": "panna-e-limoni",
+    "title": "Panna e limoni",
+    "category": "Desserts",
+    "ingredients": [
+      "4 biologische citroenen",
+      "100 ml verse slagrooms",
+      "125 g buffelmascarpone",
+      "30 g kristalsuiker",
+      "¼ tl vanille-extract",
+      "70 ml limoncello",
+      "8 blaadjes munt",
+      "Zout"
+    ],
+    "steps": [
+      "Boen de citroenen en halveer in de lengte. Snijd het vruchtvlees los uit de schil en pers uit. De schil is het bakje, die moet heel blijven",
+      "Klop de slagroom stijf en roer samen met de mascarpone, de suiker, het vanille-extract, 30 ml citroensap, ½ el limoncello en een snuf zout. Meng tot een luchtige crème. Doe het mengsel in de citroenen in de koelkast en laat 2 uur koelen",
+      "Breng de rest van de limoncello aan de kook en reduceer tot een siroop (+/- de helft). Serveer de citroenen met de siroop en muntblaadjes."
+    ],
+    "dish": "Dessert",
+    "cuisine": "Europees / Italiaans",
+    "diet": [
+      "Vegetarisch"
+    ],
+    "source": "",
+    "incomplete": false
+  }
+]
