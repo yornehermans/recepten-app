@@ -1,18 +1,18 @@
-YORNE'S RECEPTENAPP - PUBLICEREN EN BACK-UPS
+YORNE'S RECEPTENAPP V4
 
-PUBLICEREN
-1. Upload alle bestanden uit deze map naar de hoofdmap van je GitHub-repository.
-2. GitHub: Settings > Pages > Deploy from a branch > main > /(root) > Save.
-3. Open de Pages-link op je telefoon en kies 'Zet op beginscherm' (iPhone) of 'App installeren' (Android).
+Upload alle bestanden uit deze map naar de hoofdmap van je GitHub Pages-repository en vervang de vorige bestanden.
 
-RECEPTEN BEHEREN
-- '+ Nieuw' maakt een recept.
-- Open een recept en kies 'Bewerken' of 'Verwijderen'.
-- Ingrediënten en stappen kun je slepen met het handvat. Op telefoon werken de pijlen omhoog/omlaag ook.
-- Bronlinks en YouTube-links kunnen in het formulier worden toegevoegd.
+NIEUW
+- Porties aanpassen van 1 tot 20; hoeveelheden aan het begin van ingrediëntenregels worden omgerekend.
+- Voorraadkast: voeg kruiden, oliën, sauzen en voorraadproducten toe.
+- Producten die op voorraad zijn worden automatisch op Niet nodig gezet.
+- Markeer een voorraadproduct als Op. Het wordt dan bij het volgende recept automatisch aan de AH-boodschappenlijst toegevoegd.
+- In het controlescherm kun je een voorraadproduct ook direct als Op of Weer op voorraad markeren.
+- Kookmodus met één stap per scherm, voortgang, ingrediëntenoverzicht, scherm wakker houden en timers van 5, 10 of een eigen aantal minuten.
+- Back-ups bevatten recepten én voorraadkast.
 
-BACK-UP
-Lokale wijzigingen staan alleen in de browser van dat apparaat. Kies daarom regelmatig 'Back-up opslaan'. Bewaar het JSON-bestand bijvoorbeeld in OneDrive, iCloud Drive of Google Drive. Kies 'Back-up terugzetten' om alle recepten uit zo'n bestand te herstellen. Importeren vervangt de huidige lokale verzameling.
+PORTIES
+De app schaalt getallen aan het begin van een ingrediëntenregel. Bijvoorbeeld 300 g wordt bij 8 in plaats van 4 porties 600 g. Tekstuele hoeveelheden zoals 'een handje' blijven ongewijzigd.
 
-ALBERT HEIJN
-De app opent per ingrediënt een AH-zoekopdracht en biedt Amazing Oriental als alternatief. Rechtstreeks automatisch toevoegen aan een ingelogd winkelmandje vereist een beveiligde serverkoppeling en zit niet in deze statische versie.
+AH
+GitHub Pages kan niet veilig rechtstreeks in een ingelogd AH-winkelmandje schrijven. De app opent gecontroleerde AH-zoekopdrachten.
