@@ -1,1 +1,10 @@
-{"name": "Yorne\u2019s Recepten", "short_name": "Recepten", "start_url": "./", "display": "standalone", "theme_color": "#c85d35", "background_color": "#fffaf2"}
+{
+  "name": "Yorne’s Recepten",
+  "short_name": "Recepten",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffaf2",
+  "theme_color": "#c85d35",
+  "lang": "nl"
+}
