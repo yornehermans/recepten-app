@@ -15,7 +15,7 @@ function v8EditorOptions(r){
   recipes.forEach(v8Geo);
   let cats=v8Values('category');if(r?.category&&!cats.includes(r.category))cats.push(r.category);
   $('#category').innerHTML='<option value="">Kies een groepering…</option>'+cats.sort((a,b)=>a.localeCompare(b,'nl')).map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');
-  let continents=V8_CONTINENTS;
+  let continents=[...new Set([...V8_CONTINENTS,...v8Values('continent')])];
   $('#continentOptions').innerHTML=continents.map(x=>`<option value="${esc(x)}"></option>`).join('');
   let countries=[...new Set([...v8Values('country'),'Overig'])].sort((a,b)=>a.localeCompare(b,'nl'));
   $('#countryOptions').innerHTML=countries.map(x=>`<option value="${esc(x)}"></option>`).join('');
