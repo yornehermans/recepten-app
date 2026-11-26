@@ -1,18 +1,20 @@
-YORNE'S RECEPTENAPP V4
+YORNE'S RECEPTENAPP V6
 
-Upload alle bestanden uit deze map naar de hoofdmap van je GitHub Pages-repository en vervang de vorige bestanden.
+Upload ALLE bestanden uit deze map naar de hoofdmap van je GitHub Pages-repository, inclusief enhancements.js, enhancements_v5.js en enhancements_v6.js.
 
-NIEUW
-- Porties aanpassen van 1 tot 20; hoeveelheden aan het begin van ingrediëntenregels worden omgerekend.
-- Voorraadkast: voeg kruiden, oliën, sauzen en voorraadproducten toe.
-- Producten die op voorraad zijn worden automatisch op Niet nodig gezet.
-- Markeer een voorraadproduct als Op. Het wordt dan bij het volgende recept automatisch aan de AH-boodschappenlijst toegevoegd.
-- In het controlescherm kun je een voorraadproduct ook direct als Op of Weer op voorraad markeren.
-- Kookmodus met één stap per scherm, voortgang, ingrediëntenoverzicht, scherm wakker houden en timers van 5, 10 of een eigen aantal minuten.
-- Back-ups bevatten recepten én voorraadkast.
+WIJZIGINGEN
+- Filter Gerecht verwijderd.
+- Keuken opgesplitst in Continent / werelddeel en Land / specifieke keuken.
+- Dieet/eiwit uitgebreid met Vegetarisch, Vegan, Vis, Gevogelte, Wild en Vlees.
+- Bij Vlees zijn meerdere subcategorieën mogelijk: Rund, Varken, Lam, Kalf, Geit, Konijn, Paard en Overig vlees.
+- Oude keukenwaarden worden automatisch omgezet waar mogelijk.
+- Kookmodus en Voorraadkast staan zichtbaar in de bovenbalk en in ieder recept.
+- Overbodige algemene knoppen Kopieer boodschappenlijst en Open AH zijn verwijderd; de links per ingrediënt blijven.
+- Cacheversie verhoogd naar v6 en oude caches worden actief verwijderd.
 
-PORTIES
-De app schaalt getallen aan het begin van een ingrediëntenregel. Bijvoorbeeld 300 g wordt bij 8 in plaats van 4 porties 600 g. Tekstuele hoeveelheden zoals 'een handje' blijven ongewijzigd.
-
-AH
-GitHub Pages kan niet veilig rechtstreeks in een ingelogd AH-winkelmandje schrijven. De app opent gecontroleerde AH-zoekopdrachten.
+BELANGRIJK NA GITHUB-UPLOAD
+1. Controleer dat enhancements_v6.js in de repository staat.
+2. Wacht tot GitHub Pages opnieuw is gepubliceerd.
+3. Open de website eenmaal in een gewone browser en herlaad volledig.
+4. Sluit daarna de geïnstalleerde app helemaal en open opnieuw.
+5. Blijft een oude versie zichtbaar: verwijder de app van het beginscherm, open de GitHub Pages-link opnieuw en installeer opnieuw.
